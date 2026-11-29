@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CurioTEC desarrolla soluciones inteligentes para automatizar el control de ingreso vehicular mediante reconocimiento de placas y tecnología.">
+<meta name="theme-color" content="#071629">
+<title>CurioTEC | Control inteligente de acceso vehicular</title>
+<style>
+:root{--navy:#071629;--navy2:#0d2440;--blue:#078fc4;--cyan:#18c4e8;--yellow:#ffc928;--white:#f5f9fc;--muted:#a9bed0;--line:rgba(139,194,220,.18);--card:#102b48}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img{max-width:100%;display:block} .hero-visual{background:rgba(8,30,51,.55);border:1px solid rgba(24,196,232,.25);border-radius:24px;padding:12px} .hero-visual img{border-radius:16px}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,22,41,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:1.35rem;letter-spacing:.3px}.brand img{width:54px;height:54px;object-fit:contain;border-radius:12px}.brand span{color:var(--cyan)}nav{display:flex;align-items:center;gap:24px;font-size:.91rem;color:#d4e3ef}nav a:hover{color:var(--cyan)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;border-radius:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:800;border:1px solid transparent;transition:.2s;cursor:pointer}.btn-primary{background:var(--cyan);color:#042033}.btn-primary:hover{background:#61ddf3;transform:translateY(-2px)}.btn-outline{border-color:rgba(24,196,232,.6);color:#e8faff}.btn-outline:hover{background:rgba(24,196,232,.1)}
+.hero{position:relative;overflow:hidden;padding:90px 0 76px;background:radial-gradient(ellipse at 78% 35%,rgba(7,143,196,.23),transparent 42%),linear-gradient(135deg,#071629 20%,#0b2744 100%)}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(24,196,232,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(24,196,232,.045) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent)}.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}.eyebrow{color:var(--yellow);font-weight:900;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,5.5vw,4.7rem);line-height:1.04;margin:16px 0 20px;letter-spacing:-2px}.hero h1 em{font-style:normal;color:var(--cyan)}.hero p{color:#c1d2df;font-size:1.08rem;max-width:610px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.hero-visual{position:relative}.hero-visual img{width:100%;max-height:470px;object-fit:contain;filter:drop-shadow(0 25px 55px rgba(0,0,0,.38));border-radius:24px}.tech-pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:rgba(13,36,64,.72);padding:9px 13px;border-radius:99px;color:#d7ebf7;font-size:.8rem;margin:6px 5px 0 0}
+section{padding:82px 0}.section-head{max-width:720px;margin-bottom:36px}.section-head .eyebrow{display:block}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:12px 0}.section-head p{color:var(--muted);margin:0}.light-section{background:#f2f7fb;color:#0b2034}.light-section .section-head p{color:#52697e}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);padding:24px;border-radius:18px}.card .num{color:var(--yellow);font-weight:900;font-size:.82rem}.card h3{margin:9px 0 8px}.card p{margin:0;color:#b5c9d9;font-size:.94rem}.icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:rgba(24,196,232,.13);color:var(--cyan);font-size:1.3rem;margin-bottom:16px}
+.about-grid,.solution-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-img,.solution-img{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0c2035}.about-img img,.solution-img img{width:100%;height:390px;object-fit:cover}.copy p{color:#bfd0dd}.copy h3{font-size:1.35rem;margin:0 0 10px}.values{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.value{border-left:3px solid var(--yellow);padding:8px 12px;background:rgba(255,255,255,.04);border-radius:0 10px 10px 0}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{padding:19px 15px;background:#fff;border:1px solid #dce8f0;border-radius:16px}.step b{color:#078fc4;font-size:1.2rem}.step h3{font-size:1rem;margin:8px 0}.step p{font-size:.85rem;color:#607589;margin:0}
+.component-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.component{background:#fff;border:1px solid #dce8f0;border-radius:17px;overflow:hidden;box-shadow:0 8px 24px rgba(9,37,61,.06)}.component img{width:100%;height:175px;object-fit:contain;background:#eaf2f8;padding:12px}.component .body{padding:17px}.component h3{margin:0 0 6px;font-size:1.02rem;color:#0b2034}.component p{font-size:.87rem;color:#62788b;margin:0}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.gallery img{width:100%;height:300px;object-fit:cover;border-radius:18px;border:1px solid var(--line)}.gallery .stack{display:grid;gap:16px}.gallery .stack img{height:142px}
+.cta{background:linear-gradient(120deg,#087eae,#0e3154);border:1px solid rgba(65,213,244,.35);padding:38px;border-radius:24px;display:flex;justify-content:space-between;align-items:center;gap:24px}.cta h2{font-size:2rem;margin:0 0 8px}.cta p{color:#d0e7f3;margin:0}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:26px}.contact-info{background:#0d2946;border:1px solid var(--line);padding:25px;border-radius:18px}.contact-item{padding:13px 0;border-bottom:1px solid var(--line);color:#d4e3ed}.contact-item:last-child{border:0}.contact-item strong{display:block;color:var(--cyan);font-size:.8rem;text-transform:uppercase;letter-spacing:1px}.form{background:#102b48;border:1px solid var(--line);padding:25px;border-radius:18px}.form label{display:block;font-size:.87rem;color:#d7e6f0;margin:12px 0 6px}.form input,.form textarea,.form select{width:100%;padding:13px 14px;border:1px solid rgba(161,198,220,.25);background:#071a2e;color:#fff;border-radius:10px;font:inherit}.form textarea{min-height:115px;resize:vertical}.form small{color:#a9bed0;display:block;margin-top:10px}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#9db3c5;font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900}.footer-brand img{width:42px;height:42px;object-fit:contain}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:20;background:#1dbb69;color:#052b1a;padding:14px 18px;border-radius:99px;font-weight:900;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+@media(max-width:900px){.hero-grid,.about-grid,.solution-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero-visual img{max-height:360px}.cards{grid-template-columns:repeat(2,1fr)}.component-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.nav{height:68px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#091d33;padding:18px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.brand img{width:45px;height:45px}.hero h1{letter-spacing:-1px}.cards,.component-grid,.steps{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery img{height:230px}.gallery .stack img{height:180px}.cta{display:block;padding:27px}.cta .btn{margin-top:18px}.footer-row{align-items:flex-start;flex-direction:column}.whatsapp{right:12px;bottom:12px;padding:12px 15px}}
+</style>
+
+<style>
+/* Sección de componentes: diseño responsivo y faja transportadora */
+.materials-belt-section{padding:82px 0 88px;overflow:hidden;background:linear-gradient(180deg,#0b2038 0%,#071629 100%)}
+.materials-belt-section .container{width:min(1160px,92%);margin:0 auto}
+.materials-belt-section .section-head{max-width:760px;margin:0 auto 38px;text-align:center}
+.materials-belt-section .section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;margin:10px 0 12px;color:#f5f9fc}
+.materials-belt-section .section-head p{color:#b5c9da;font-size:1rem}
+.belt-shell{position:relative;padding:18px 0 24px;border:1px solid rgba(24,196,232,.24);border-radius:22px;background:rgba(4,15,29,.65);box-shadow:0 20px 50px rgba(0,0,0,.22)}
+.belt-window{position:relative;overflow:hidden;width:100%;padding:16px 0 20px}
+.belt-window:before,.belt-window:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:70px;pointer-events:none}
+.belt-window:before{left:0;background:linear-gradient(90deg,#081a2e,transparent)}
+.belt-window:after{right:0;background:linear-gradient(270deg,#081a2e,transparent)}
+.belt-track{display:flex;gap:22px;width:max-content;animation:curiotec-belt 5s linear infinite;will-change:transform}
+.belt-card{flex:0 0 250px;min-height:300px;overflow:hidden;border:1px solid rgba(24,196,232,.4);border-radius:17px;background:linear-gradient(160deg,#153553,#0d2440);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.belt-photo{height:175px;margin:10px 10px 0;border-radius:11px;background:#f4f7fa;display:flex;align-items:center;justify-content:center;padding:13px}
+.belt-photo img{width:100%;height:100%;object-fit:contain}
+.belt-copy{padding:15px 16px 18px}
+.belt-copy h3{font-size:1.05rem;line-height:1.25;margin:0 0 8px;color:#fff}
+.belt-copy p{font-size:.9rem;line-height:1.5;color:#c5d8e9;margin:0}
+.belt-rollers{display:flex;justify-content:space-around;padding:0 22px}
+.belt-rollers span{width:15px;height:15px;border-radius:50%;background:#123d5b;border:2px solid #20bfe6;box-shadow:0 0 12px rgba(24,196,232,.28)}
+.belt-note{text-align:center;color:#a9bed0;font-size:.85rem;margin:18px auto 0;max-width:850px}
+@keyframes curiotec-belt{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:700px){.materials-belt-section{padding:58px 0}.belt-card{flex-basis:220px;min-height:285px}.belt-photo{height:155px}.belt-window:before,.belt-window:after{width:24px}.belt-shell{border-radius:15px}}
+@media(prefers-reduced-motion:reduce){.belt-track{animation:none;transform:none}}
+</style>
+
+
+<style>
+/* Inicio y galería actualizados con material real del proyecto */
+.hero-visual img{width:100%;height:100%;max-height:460px;object-fit:contain;object-position:center;border-radius:20px}
+.curio-gallery{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.75fr);gap:20px;align-items:stretch}
+.gallery-main,.gallery-video{margin:0;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#0b2744;box-shadow:0 14px 32px rgba(0,0,0,.18)}
+.gallery-main img{display:block;width:100%;height:100%;min-height:330px;max-height:440px;object-fit:contain;background:#f4f8fc;padding:8px}
+.gallery-main figcaption{padding:12px 16px;color:#eaf6ff;font-size:.9rem;background:#0c3155}
+.gallery-video{padding:12px;display:flex;flex-direction:column;justify-content:center}
+.gallery-video video{display:block;width:100%;max-height:245px;aspect-ratio:16/9;object-fit:contain;border-radius:12px;background:#020914}
+.gallery-video p{color:#c4d8e8;font-size:.9rem;line-height:1.45;margin:12px 3px 3px}
+.video-tag{display:inline-flex;align-self:flex-start;margin:0 0 10px;padding:6px 11px;border-radius:30px;background:#ffcc36;color:#142a40;font-weight:800;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase}
+@media(max-width:760px){.curio-gallery{grid-template-columns:1fr}.gallery-main img{min-height:220px}.gallery-video video{max-height:280px}}
+</style>
+
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#inicio"><img src="assets/image_1.png" alt="Logo CurioTEC"><span>CurioTEC</span></a>
+<button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#solucion">Solución</a><a href="#materiales">Materiales</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="container hero-grid">
+<div><span class="eyebrow">Innovación · Automatización · Seguridad</span><h1>El futuro del acceso vehicular <em>comienza aquí.</em></h1>
+<p>Desarrollamos una solución inteligente para agilizar el ingreso de vehículos mediante captura y reconocimiento de placas, verificación de autorizaciones y control automatizado de barreras.</p>
+<div class="actions"><a class="btn btn-primary" href="#solucion">Conocer la solución <span>→</span></a><a class="btn btn-outline" href="#contacto">Solicitar información</a></div>
+<div style="margin-top:20px"><span class="tech-pill">ESP32-CAM</span><span class="tech-pill">Python + OCR</span><span class="tech-pill">Base de datos</span><span class="tech-pill">Servomotor</span></div></div>
+<div class="hero-visual"><img src="assets/image_2.png" alt="Prototipo físico CurioTEC"></div>
+</div></section>
+
+<section id="nosotros"><div class="container about-grid">
+<div class="about-img"><img src="assets/image_3.jpg" alt="Maqueta física del prototipo CurioTEC"></div>
+<div class="copy"><span class="eyebrow">Quiénes somos</span><h2>La tecnología al servicio de un acceso más eficiente.</h2>
+<p>CurioTEC es un proyecto tecnológico nacido para responder a las demoras que se producen durante el ingreso vehicular a TECSUP y en otros establecimientos con acceso de vehículos.</p>
+<p>Buscamos convertir una tarea repetitiva en un proceso más organizado, con herramientas de reconocimiento y automatización.</p>
+<div class="values"><div class="value"><b>Misión</b><br><small>Desarrollar soluciones tecnológicas que automaticen y mejoren el control de acceso vehicular.</small></div><div class="value"><b>Visión</b><br><small>Ser una solución adaptable a instituciones, empresas y estacionamientos.</small></div></div></div>
+</div></section>
+
+<section class="light-section" id="solucion"><div class="container">
+<div class="section-head"><span class="eyebrow">Nuestra solución</span><h2>Un proceso inteligente, de principio a fin.</h2><p>CurioTEC propone integrar captura de imagen, reconocimiento de caracteres y verificación de datos para gestionar el acceso vehicular.</p></div>
+<div class="solution-grid"><div class="solution-img"><img src="assets/image_4.png" alt="Representación del sistema de acceso vehicular CurioTEC"></div>
+<div><div class="steps" style="grid-template-columns:1fr">
+<div class="step"><b>01</b><h3>Captura de placa</h3><p>La cámara ESP32-CAM obtiene una imagen del vehículo y su matrícula.</p></div>
+<div class="step"><b>02</b><h3>Reconocimiento OCR</h3><p>El software procesa la imagen e identifica los caracteres de la placa.</p></div>
+<div class="step"><b>03</b><h3>Verificación</h3><p>La información reconocida se contrasta con los registros de la base de datos.</p></div>
+<div class="step"><b>04</b><h3>Control de barrera</h3><p>Si el vehículo está autorizado, el sistema activa el mecanismo de apertura.</p></div>
+</div></div></div>
+</div></section>
+
+
+<section id="materiales" class="materials-belt-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Materiales y componentes</span>
+      <h2>La tecnología que hace posible CurioTEC.</h2>
+      <p>Conoce los principales componentes electrónicos y elementos de conexión del prototipo.</p>
+    </div>
+    <div class="belt-shell">
+      <div class="belt-window" aria-label="Carrusel continuo de componentes">
+        <div class="belt-track"><article class="belt-card"><div class="belt-photo"><img src="https://abacasstorageaccnt.blob.core.windows.net/cirkit/b6fea144-67e6-416a-af83-9b6222ea9c4c.png" alt="ESP32-CAM" loading="lazy"></div><div class="belt-copy"><h3>ESP32-CAM</h3><p>Módulo de cámara para capturar la placa del vehículo.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://esclibya.com/cdn/shop/files/IMG-2949.png?v=1725352698&width=1445" alt="Servomotor SG90" loading="lazy"></div><div class="belt-copy"><h3>Servomotor SG90</h3><p>Acciona el movimiento de la barrera a escala.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://m.media-amazon.com/images/I/61n7zUlze-L._AC_SL1000_.jpg" alt="Cables Dupont" loading="lazy"></div><div class="belt-copy"><h3>Cables Dupont</h3><p>Conectan los módulos y componentes electrónicos.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://makerbazar.in/cdn/shop/products/LCDBlueMakerBazar1_800x.jpg?v=1698995175" alt="Pantalla LCD 16×2" loading="lazy"></div><div class="belt-copy"><h3>Pantalla LCD 16×2</h3><p>Permite mostrar mensajes y estados del sistema.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://m.media-amazon.com/images/I/71eaiEwkCLL._SL1000_.jpg" alt="Protoboard" loading="lazy"></div><div class="belt-copy"><h3>Protoboard</h3><p>Facilita el montaje de conexiones del circuito.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://m.media-amazon.com/images/I/71eaiEwkCLL._SL1000_.jpg" alt="LEDs y resistencias" loading="lazy"></div><div class="belt-copy"><h3>LEDs y resistencias</h3><p>Elementos de señalización y acondicionamiento del circuito.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://3v3.com.ua/data/big/69427_wx_dc12003_5v_700ma_2.jpg" alt="Fuente de alimentación" loading="lazy"></div><div class="belt-copy"><h3>Fuente de alimentación</h3><p>Suministra energía adecuada al prototipo.</p></div></article><article class="belt-card"><div class="belt-photo"><img src="https://abacasstorageaccnt.blob.core.windows.net/cirkit/b6fea144-67e6-416a-af83-9b6222ea9c4c.png" alt="ESP32-CAM" loading="lazy"></div><div class="belt-copy"><h3>ESP32-CAM</h3><p>Módulo de cámara para capturar la placa del vehículo.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://esclibya.com/cdn/shop/files/IMG-2949.png?v=1725352698&width=1445" alt="Servomotor SG90" loading="lazy"></div><div class="belt-copy"><h3>Servomotor SG90</h3><p>Acciona el movimiento de la barrera a escala.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://m.media-amazon.com/images/I/61n7zUlze-L._AC_SL1000_.jpg" alt="Cables Dupont" loading="lazy"></div><div class="belt-copy"><h3>Cables Dupont</h3><p>Conectan los módulos y componentes electrónicos.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://makerbazar.in/cdn/shop/products/LCDBlueMakerBazar1_800x.jpg?v=1698995175" alt="Pantalla LCD 16×2" loading="lazy"></div><div class="belt-copy"><h3>Pantalla LCD 16×2</h3><p>Permite mostrar mensajes y estados del sistema.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://m.media-amazon.com/images/I/71eaiEwkCLL._SL1000_.jpg" alt="Protoboard" loading="lazy"></div><div class="belt-copy"><h3>Protoboard</h3><p>Facilita el montaje de conexiones del circuito.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://m.media-amazon.com/images/I/71eaiEwkCLL._SL1000_.jpg" alt="LEDs y resistencias" loading="lazy"></div><div class="belt-copy"><h3>LEDs y resistencias</h3><p>Elementos de señalización y acondicionamiento del circuito.</p></div></article>
+<article class="belt-card"><div class="belt-photo"><img src="https://3v3.com.ua/data/big/69427_wx_dc12003_5v_700ma_2.jpg" alt="Fuente de alimentación" loading="lazy"></div><div class="belt-copy"><h3>Fuente de alimentación</h3><p>Suministra energía adecuada al prototipo.</p></div></article></div>
+      </div>
+      <div class="belt-rollers"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="galeria"><div class="container">
+  <div class="section-head"><span class="eyebrow">Galería</span><h2>CurioTEC en desarrollo.</h2>
+  <p>Avances del prototipo, pruebas de reconocimiento y registro de accesos.</p></div>
+  <div class="curio-gallery">
+    <figure class="gallery-main"><img src="assets/image_5.png" alt="Panel de CurioTEC: último registro, historial de placas y placas permitidas"><figcaption>Panel de registro y verificación de placas</figcaption></figure>
+    <div class="gallery-video"><span class="video-tag">Video del prototipo</span><video src="assets/demo.mp4" autoplay muted loop playsinline controls preload="metadata"></video><p>Demostración del proyecto CurioTEC en funcionamiento.</p></div>
+  </div>
+</div></section>
+
+<section><div class="container"><div class="cta"><div><h2>¿Buscas mejorar el control de acceso vehicular?</h2><p>Conversemos sobre cómo CurioTEC puede adaptarse a las necesidades de tu institución o empresa.</p></div><a class="btn btn-primary" href="#contacto">Solicitar información →</a></div></div></section>
+
+<section id="contacto"><div class="container"><div class="section-head"><span class="eyebrow">Hablemos</span><h2>Conecta con CurioTEC.</h2><p>Escríbenos para solicitar información sobre nuestra propuesta tecnológica.</p></div>
+<div class="contact-grid"><div class="contact-info"><h3>Información de contacto</h3>
+<div class="contact-item"><strong>WhatsApp / Teléfono</strong>+51 987 025 672</div>
+<div class="contact-item"><strong>Correo electrónico</strong><a href="mailto:luis.condori.q@tecsup.edu.pe">luis.condori.q@tecsup.edu.pe</a></div>
+<div class="contact-item"><strong>Ubicación</strong>TECSUP, Perú</div>
+<div class="contact-item"><strong>Redes sociales</strong>Perfiles oficiales próximamente.</div></div>
+<form class="form" id="contactForm"><h3>Solicita información o cotización</h3>
+<label for="name">Nombre</label><input id="name" name="name" required placeholder="Tu nombre">
+<label for="email">Correo electrónico</label><input id="email" name="email" type="email" required placeholder="tu@correo.com">
+<label for="organization">Institución o empresa</label><input id="organization" name="organization" placeholder="Nombre de tu institución">
+<label for="message">¿En qué podemos ayudarte?</label><textarea id="message" name="message" required placeholder="Cuéntanos qué necesitas..."></textarea>
+<button class="btn btn-primary" type="submit">Enviar solicitud →</button><small>Al enviar, se abrirá tu aplicación de correo con el mensaje preparado. Este formulario no almacena datos en un servidor.</small>
+</form></div></div></section>
+</main>
+<footer><div class="container footer-row"><div class="footer-brand"><img src="assets/image_6.png" alt="">CurioTEC</div><div>Ideas · Diseño · Innovación</div><div>© <span id="year"></span> CurioTEC. Proyecto tecnológico.</div></div></footer>
+<a class="whatsapp" href="https://wa.me/51987025672?text=Hola%20CurioTEC%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20su%20sistema%20de%20acceso%20vehicular." target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();const f=new FormData(e.target);
+ const subject=encodeURIComponent('Consulta desde la web de CurioTEC');
+ const body=encodeURIComponent(`Nombre: ${f.get('name')}\nCorreo: ${f.get('email')}\nInstitución: ${f.get('organization')}\n\nMensaje:\n${f.get('message')}`);
+ window.location.href=`mailto:luis.condori.q@tecsup.edu.pe?subject=${subject}&body=${body}`;
+});
+</script>
+</body></html>
